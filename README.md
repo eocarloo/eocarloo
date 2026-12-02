@@ -2,7 +2,7 @@
 
 # Hey 👋 I'm Carlos Eduardo
 
-### Node.js Student • FrontEnd Developer
+### Unibes Student • FrontEnd Developer
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlos-eduardo2807)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/eocarloo)
@@ -19,11 +19,6 @@
 <img src="https://skillicons.dev/icons?i=js,html,css" />
 </p>
 
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,postgresql,supabase,java,spring" />
-</p>
 
 ### Tools
 
